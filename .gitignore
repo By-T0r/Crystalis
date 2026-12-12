@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/LICENSE
+!/resources/
+/resources/*
+!/resources/shaders/
+/resources/shaders/*
+!/resources/shaders/vulkan/
+/resources/shaders/vulkan/*
+!/resources/shaders/vulkan/tfx.glsl
+!/screenshots/
+/screenshots/*
+!/screenshots/menu.png
